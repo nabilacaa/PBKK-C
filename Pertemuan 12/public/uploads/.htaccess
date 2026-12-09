@@ -1,0 +1,5 @@
+# Folder upload hanya untuk berkas statis: skrip tidak boleh dijalankan dari sini.
+<FilesMatch "\.(php|phtml|phar|php\d|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,20 @@
+:root { --toko: #1f3a60; --aksen: #f59f00; }
+body { background: #f6f7fb; }
+.bg-toko { background: var(--toko); }
+.text-toko { color: var(--toko); }
+.btn-toko { background: var(--toko); border-color: var(--toko); color: #fff; }
+.btn-toko:hover { background: #142844; border-color: #142844; color: #fff; }
+.hero { background: linear-gradient(120deg, #1f3a60 0%, #2f5d94 100%); color: #fff; }
+.card-produk img { aspect-ratio: 4 / 3; object-fit: cover; }
+.card-produk { transition: transform .15s ease, box-shadow .15s ease; }
+.card-produk:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.08); }
+.chip { border-radius: 999px; }
+.stepper { display: flex; justify-content: space-between; position: relative; }
+.stepper::before { content: ""; position: absolute; top: 16px; left: 8%; right: 8%; height: 3px; background: #dee2e6; }
+.stepper .step { position: relative; text-align: center; flex: 1; font-size: .85rem; color: #6c757d; }
+.stepper .dot { width: 34px; height: 34px; border-radius: 50%; background: #dee2e6; color: #fff; display: flex;
+                align-items: center; justify-content: center; margin: 0 auto .35rem; font-weight: 700; }
+.stepper .done .dot { background: #198754; }
+.stepper .now .dot { background: var(--aksen); }
+.stepper .done, .stepper .now { color: #212529; font-weight: 600; }
+.qty-input { max-width: 90px; }

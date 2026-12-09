@@ -1,0 +1,114 @@
+/* =========================================================
+   ShopEase - tema "Terakota"
+   Warna dan font diatur lewat variabel CSS agar mudah diganti.
+   ========================================================= */
+
+@font-face { font-family: "DM Sans"; font-weight: 400; font-display: swap; src: url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 500; font-display: swap; src: url("../fonts/dm-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 700; font-display: swap; src: url("../fonts/dm-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 600; font-display: swap; src: url("../fonts/bricolage-grotesque-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; font-display: swap; src: url("../fonts/bricolage-grotesque-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; font-display: swap; src: url("../fonts/bricolage-grotesque-latin-800-normal.woff2") format("woff2"); }
+
+:root {
+    --kopi:      #2B1E16;   /* teks utama, footer */
+    --terra:     #C65D3B;   /* aksi utama */
+    --terra-tua: #A9482A;
+    --krem:      #FBF6EE;   /* latar halaman */
+    --pasir:     #F1E6D6;   /* latar kartu sekunder */
+    --sage:      #7D8F69;   /* aksen */
+    --mustard:   #E4A84A;   /* aksen */
+    --garis:     #E6D9C6;
+    --radius:    1rem;
+
+    --bs-body-font-family: "DM Sans", system-ui, sans-serif;
+    --bs-body-color: var(--kopi);
+    --bs-body-bg: var(--krem);
+    --bs-link-color-rgb: 198, 93, 59;
+    --bs-link-hover-color-rgb: 169, 72, 42;
+}
+
+.judul, h1, h2, h3, .navbar-brand { font-family: "Bricolage Grotesque", "DM Sans", sans-serif; letter-spacing: -0.01em; }
+.text-terra   { color: var(--terra) !important; }
+.text-mustard { color: var(--mustard) !important; }
+.text-sage    { color: var(--sage) !important; }
+.link-terra   { color: var(--terra); text-decoration: none; }
+.link-terra:hover { color: var(--terra-tua); }
+
+/* ---------- Navbar ---------- */
+.pita-info { background: var(--kopi); color: var(--krem); }
+.navbar-toko { background: rgba(251, 246, 238, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--garis); }
+.navbar-brand { font-weight: 800; font-size: 1.4rem; color: var(--kopi); }
+.logo-kotak { display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: .6rem; background: var(--terra); color: #fff; font-size: 1.1rem; }
+.navbar-toko .nav-link { color: var(--kopi); font-weight: 500; padding: .45rem .9rem !important; border-radius: 999px; }
+.navbar-toko .nav-link:hover { background: var(--pasir); }
+.navbar-toko .nav-link.active { background: var(--kopi); color: var(--krem); }
+
+/* ---------- Tombol ---------- */
+.btn { border-radius: 999px; font-weight: 600; }
+.btn-terra   { background: var(--terra); color: #fff; border: 2px solid var(--terra); }
+.btn-terra:hover, .btn-terra:focus { background: var(--terra-tua); border-color: var(--terra-tua); color: #fff; }
+.btn-garis   { border: 2px solid var(--kopi); color: var(--kopi); background: transparent; }
+.btn-garis:hover { background: var(--kopi); color: var(--krem); }
+.btn-mustard { background: var(--mustard); color: var(--kopi); border: 2px solid var(--mustard); }
+.btn-mustard:hover { background: #d4952f; border-color: #d4952f; color: var(--kopi); }
+
+/* ---------- Umum ---------- */
+.badge-pil { display: inline-block; padding: .35rem .85rem; border-radius: 999px; background: var(--pasir); border: 1px solid var(--garis); font-size: .85rem; font-weight: 500; }
+.hero { background: radial-gradient(circle at 85% 20%, rgba(228, 168, 74, .25), transparent 45%), radial-gradient(circle at 10% 90%, rgba(125, 143, 105, .2), transparent 40%); }
+.kepala-halaman { background: var(--pasir); border-bottom: 1px solid var(--garis); }
+
+.panel-kategori, .kartu-fitur, .kartu-janji, .kartu-info, .kartu-form, .kartu-langkah {
+    background: #fff; border: 1px solid var(--garis); border-radius: var(--radius); padding: 1.5rem;
+}
+.panel-kategori { box-shadow: 0 1rem 2rem -1.2rem rgba(43, 30, 22, .35); }
+.kotak-kategori { display: flex; flex-direction: column; gap: .5rem; padding: 1.1rem; border-radius: .8rem; background: var(--krem); border: 1px solid var(--garis); color: var(--kopi); text-decoration: none; font-weight: 600; transition: transform .15s, border-color .15s; }
+.kotak-kategori i { font-size: 1.6rem; color: var(--terra); }
+.kotak-kategori:hover { transform: translateY(-3px); border-color: var(--terra); color: var(--kopi); }
+
+.kartu-fitur i { display: inline-grid; place-items: center; width: 3rem; height: 3rem; border-radius: .8rem; background: var(--pasir); color: var(--terra); font-size: 1.4rem; }
+.kartu-janji { background: var(--pasir); }
+.kartu-langkah { display: flex; gap: 1rem; align-items: center; }
+.kartu-langkah .nomor { flex: none; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--terra); color: #fff; font-weight: 700; }
+.ikon-bulat { flex: none; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--pasir); color: var(--terra); }
+.ajakan { background: var(--kopi); color: var(--krem); border-radius: var(--radius); padding: 2rem; }
+
+/* ---------- Produk ---------- */
+.kartu-produk { position: relative; background: #fff; border: 1px solid var(--garis); border-radius: var(--radius); overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.kartu-produk:hover { transform: translateY(-4px); box-shadow: 0 .8rem 1.6rem -1rem rgba(43, 30, 22, .45); }
+.kartu-produk .gambar, .gambar-besar { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; color: #fff; }
+.kartu-produk .gambar i { font-size: 3rem; }
+.gambar-besar { aspect-ratio: 1 / 1; border-radius: var(--radius); }
+.gambar-besar i { font-size: 7rem; }
+.warna-terra   { background: linear-gradient(135deg, #D9785A, var(--terra-tua)); }
+.warna-sage    { background: linear-gradient(135deg, #98A985, #5F7050); }
+.warna-mustard { background: linear-gradient(135deg, #F0C277, #CF8F2E); }
+.warna-kopi    { background: linear-gradient(135deg, #6B5444, var(--kopi)); }
+.label-stok { position: absolute; top: .6rem; left: .6rem; padding: .2rem .6rem; border-radius: 999px; background: #fff; color: var(--terra); font-size: .75rem; font-weight: 700; }
+.label-stok.habis { background: var(--kopi); color: #fff; }
+.harga { font-weight: 700; color: var(--terra); }
+
+.chip { display: inline-flex; align-items: center; padding: .4rem .95rem; border-radius: 999px; border: 1px solid var(--garis); background: #fff; color: var(--kopi); text-decoration: none; font-weight: 500; font-size: .92rem; }
+.chip:hover { border-color: var(--terra); color: var(--terra); }
+.chip.aktif { background: var(--terra); border-color: var(--terra); color: #fff; }
+
+.breadcrumb a { color: var(--terra); text-decoration: none; }
+
+/* ---------- Form ---------- */
+.form-control, .form-select { border-radius: .7rem; border-color: var(--garis); padding: .65rem .9rem; }
+.form-control:focus, .form-select:focus { border-color: var(--terra); box-shadow: 0 0 0 .2rem rgba(198, 93, 59, .2); }
+
+/* ---------- Footer ---------- */
+.footer-toko { background: var(--kopi); color: var(--krem); }
+.footer-toko a { color: var(--krem); opacity: .75; text-decoration: none; }
+.footer-toko a:hover { opacity: 1; color: var(--mustard); }
+
+/* ---------- 404 ---------- */
+.angka-404 { font-size: clamp(5rem, 18vw, 9rem); font-weight: 800; line-height: 1; color: var(--terra); }
+.angka-404 i { font-size: .8em; color: var(--kopi); margin: 0 .05em; }
+
+@media (max-width: 575.98px) {
+    .panel-kategori, .kartu-form, .kartu-info { padding: 1.1rem; }
+    .ajakan { padding: 1.5rem; }
+}
+.footer-toko li { overflow-wrap: anywhere; }
